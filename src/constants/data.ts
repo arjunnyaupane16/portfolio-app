@@ -68,23 +68,6 @@ export const portfolioData: PortfolioData = {
             }
         },
         {
-            id: "5",
-            title: "Eternal Love",
-            description: "A luxury cinematic digital love letter inspired by Rolls-Royce La Rose Noire Droptail, featuring sophisticated animations and storytelling.",
-            tech: ["React.js", "GSAP", "Lenis", "Framer Motion"],
-            image: "/projects/eternal-love.png",
-            demo: "https://eternal-love-omega.vercel.app/",
-            github: "https://github.com/arjunnyaupane16/Eternal-Love",
-            color: "#ff3366",
-            category: "Interaction & Design",
-            year: "2024",
-            tags: ["React.js", "GSAP", "Lenis"],
-            links: {
-                live: "https://eternal-love-omega.vercel.app/",
-                github: "https://github.com/arjunnyaupane16/Eternal-Love"
-            }
-        },
-        {
             id: "6",
             title: "Maison Aurelia",
             description: "A high-end luxury brand experience with cinematic storytelling, smooth transitions, and premium SaaS-style interaction design.",
@@ -140,8 +123,7 @@ export const portfolioData: PortfolioData = {
         email: "arjunnyaupane16@gmail.com",
         linkedin: "https://linkedin.com/in/arjunnyaupane16",
         github: "https://github.com/arjunnyaupane16",
-        phone: "+977 9800000000",
-        location: "India / Nepal"
+        location: "Nepal"
     },
     socials: {
         github: "https://github.com/arjunnyaupane16",
